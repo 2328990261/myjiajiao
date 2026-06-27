@@ -1,0 +1,29 @@
+# 完整数据库备份（仅保留本地，不上传仓库）
+myjiajiao.sql
+tjiajiao91.sql
+**/myjiajiao.sql
+**/tjiajiao91.sql
+**/*.sql
+
+# 环境与密钥
+.env
+**/.env
+!.env.example
+
+# 依赖与构建产物
+node_modules/
+vendor/
+dist/
+unpackage/
+
+# 运行时与上传
+**/runtime/
+**/public/uploads/*
+!**/public/uploads/.gitkeep
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
