@@ -1,9 +1,6 @@
-# 完整数据库备份（仅保留本地，不上传仓库）
-myjiajiao.sql
-tjiajiao91.sql
-**/myjiajiao.sql
-**/tjiajiao91.sql
+# 忽略零散 sql，完整库备份保留在 SQL 目录
 **/*.sql
+!tjiajiao91-main/new_system/SQL/myjiajiao.sql
 
 # 环境与密钥
 .env

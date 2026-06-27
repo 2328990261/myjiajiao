@@ -24,11 +24,11 @@ cd myjiajiao
 直接使用**完整数据库备份**初始化：
 
 1. 在 MySQL 中创建空数据库
-2. 导入完整 SQL 文件（`myjiajiao.sql`）
+2. 导入完整 SQL 文件（仓库内路径：`tjiajiao91-main/new_system/SQL/myjiajiao.sql`）
 3. 在后端 `.env` 中配置数据库连接
 
 ```bash
-mysql -u用户名 -p 数据库名 < myjiajiao.sql
+mysql -u用户名 -p 数据库名 < tjiajiao91-main/new_system/SQL/myjiajiao.sql
 ```
 
 也可通过管理后台 **数据导入** 功能上传 `.sql` 文件导入。
@@ -73,6 +73,7 @@ npm install && npm run dev
 | `tjiajiao91-main/new_system/frontend/user/` | 用户站（Vue 3 + Vite） |
 | `tjiajiao91-main/微信小程序/预约家教小程序/` | 微信 uni-app 小程序 |
 | `tjiajiao91-main/预约家教小程序(支付宝)/` | 支付宝端 uni-app 小程序 |
+| `tjiajiao91-main/new_system/SQL/myjiajiao.sql` | 完整数据库备份 |
 | `nginx_production.conf` | 生产环境 Nginx 配置参考 |
 | `thinkphp_rewrite.conf` | ThinkPHP 伪静态规则参考 |
 
